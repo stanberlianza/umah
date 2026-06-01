@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>TEST THAILAND</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#000;
+color:#fff;
+}
+
+.header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:10px 15px;
+border-bottom:1px solid #1a1a1a;
+background:#050505;
+}
+
+.logo{
+font-size:42px;
+font-weight:bold;
+color:#ff0000;
+}
+
+.search{
+width:600px;
+max-width:40%;
+}
+
+.search input{
+width:100%;
+padding:18px;
+border:none;
+outline:none;
+border-radius:18px;
+background:#111;
+color:#fff;
+}
+
+.section-title{
+font-size:26px;
+font-weight:bold;
+margin:40px 0 25px;
+padding:0 15px;
+}
+
+.movie-grid{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+gap:30px;
+padding:0 15px 30px;
+}
+
+.movie-card{
+background:#0b0b0b;
+border-radius:28px;
+overflow:hidden;
+position:relative;
+border:1px solid #1a1a1a;
+transition:.3s;
+}
+
+.movie-card:hover{
+transform:translateY(-6px);
+}
+
+.movie-card img{
+width:100%;
+height:450px;
+object-fit:cover;
+display:block;
+}
+
+.badge{
+position:absolute;
+top:15px;
+left:15px;
+background:#ff0000;
+padding:8px 14px;
+border-radius:14px;
+font-size:14px;
+font-weight:bold;
+}
+
+.info{
+padding:18px;
+}
+
+.title{
+font-size:20px;
+font-weight:bold;
+line-height:1.5;
+margin-bottom:10px;
+}
+
+.meta{
+font-size:14px;
+color:#aaa;
+}
+
+@media(max-width:768px){
+
+.logo{
+font-size:28px;
+}
+
+.search{
+max-width:50%;
+}
+
+.movie-grid{
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+}
+
+.movie-card img{
+height:280px;
+}
+
+.title{
+font-size:16px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header class="header">
+
+<div class="logo">
+THB THAILAND
+</div>
+
+<div class="search">
+<input type="text" placeholder="ค้นหาหนัง...">
+</div>
+
+</header>
+
+<h2 class="section-title">
+หนังใหม่ล่าสุด
+</h2>
+
+<div class="movie-grid">
+
+<div class="movie-card">
+<span class="badge">HD</span>
+<img src="poster1.jpg">
+<div class="info">
+<div class="title">สี่ โครมิน เดอะ มัมมี่ (2026)</div>
+<div class="meta">2026 • สยองขวัญ,ลึกลับ</div>
+</div>
+</div>
+
+<div class="movie-card">
+<span class="badge">HD</span>
+<img src="poster2.jpg">
+<div class="info">
+<div class="title">เขากะลา (2026)</div>
+<div class="meta">2026 • หนังชีวิต</div>
+</div>
+</div>
+
+<div class="movie-card">
+<span class="badge">HD</span>
+<img src="poster3.jpg">
+<div class="info">
+<div class="title">โกฮัง..หัวใจโกโฮม (2026)</div>
+<div class="meta">2026 • หนังชีวิต</div>
+</div>
+</div>
+
+<div class="movie-card">
+<span class="badge">HD</span>
+<img src="poster4.jpg">
+<div class="info">
+<div class="title">คุณแพะหัวใจไม่แพ้ (2026)</div>
+<div class="meta">2026 • Animation</div>
+</div>
+</div>
+
+<div class="movie-card">
+<span class="badge">HD</span>
+<img src="poster5.jpg">
+<div class="info">
+<div class="title">กล่องผีสั่งวิญญาณ (2026)</div>
+<div class="meta">2026 • Horror</div>
+</div>
+</div>
+
+<div class="movie-card">
+<span class="badge">HD</span>
+<img src="poster6.jpg">
+<div class="info">
+<div class="title">อวตาร 3 อัคนีและธุลีดิน</div>
+<div class="meta">2025 • Sci-Fi</div>
+</div>
+</div>
+
+</div>
+
+</body>
+</html>
